@@ -3,254 +3,542 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Portofolio Saya</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Menghubungkan HTML dengan CSS -->
+    <title>Portfolio - Safari Akbar</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS Sendiri -->
     <link rel="stylesheet" href="style.css">
 </head>
 
+
 <body>
 
-    <!-- =========================
+
+    <!-- ==================================================
          NAVBAR
-    ========================== -->
-    <header class="navbar">
+    =================================================== -->
 
-        <div class="logo">
-            MyPortfolio
-        </div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
 
-        <nav class="menu">
-            <a href="#home">Home</a>
-            <a href="#biodata">Biodata</a>
-            <a href="#portofolio">Portofolio</a>
-        </nav>
+        <div class="container">
 
-    </header>
-
-
-    <!-- =========================
-         SECTION HOME / HERO
-    ========================== -->
-    <section id="home" class="hero">
-
-        <!-- Bagian kiri -->
-        <div class="hero-text">
-
-            <p class="small-title">
-                HALO, SAYA
-            </p>
-
-            <h1>
-                Safari Akbar
-            </h1>
-
-            <h2>
-                Web Developer
-            </h2>
-
-            <p class="description">
-                Selamat datang di website portofolio saya.
-                Saya memiliki ketertarikan pada dunia teknologi,
-                desain website, dan pengembangan aplikasi web.
-            </p>
-
-            <a href="#portofolio" class="button">
-                Lihat Portofolio
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="bi bi-code-slash"></i>
+                MyPortfolio
             </a>
 
-        </div>
+
+            <!-- Tombol hamburger untuk HP -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
 
-        <!-- Bagian kanan -->
-        <div class="hero-image">
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
 
-            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
-                alt="Workspace Web Developer">
+                <ul class="navbar-nav ms-auto">
 
-        </div>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">
+                            Home
+                        </a>
+                    </li>
 
-    </section>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#biodata">
+                            Biodata
+                        </a>
+                    </li>
 
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portofolio">
+                            Portofolio
+                        </a>
+                    </li>
 
-    <!-- =========================
-         SECTION BIODATA
-    ========================== -->
-    <section id="biodata" class="biodata">
+                </ul>
 
-        <div class="section-title">
-
-            <p class="small-title">
-                TENTANG SAYA
-            </p>
-
-            <h2>
-                About Me
-            </h2>
-
-            <p>
-                Berikut adalah informasi singkat mengenai diri saya.
-            </p>
-
-        </div>
-
-
-        <!-- GRID BIODATA -->
-        <div class="biodata-grid">
-
-            <div class="biodata-box">
-                <span>👤</span>
-                <h3>Full Name</h3>
-                <p>Safari Akbar</p>
-            </div>
-
-            <div class="biodata-box">
-                <span>🎓</span>
-                <h3>Education</h3>
-                <p>SMK / Mahasiswa</p>
-            </div>
-
-            <div class="biodata-box">
-                <span>💼</span>
-                <h3>Pekerjaan</h3>
-                <p>Web Developer</p>
-            </div>
-
-            <div class="biodata-box">
-                <span>📞</span>
-                <h3>Contact</h3>
-                <p>0812-3456-7890</p>
-            </div>
-
-            <div class="biodata-box">
-                <span>🎮</span>
-                <h3>Hobi</h3>
-                <p>Coding & Gaming</p>
-            </div>
-
-            <div class="biodata-box">
-                <span>📍</span>
-                <h3>Alamat</h3>
-                <p>Indonesia</p>
             </div>
 
         </div>
 
-    </section>
+    </nav>
 
 
-    <!-- =========================
-         SECTION PORTOFOLIO
-    ========================== -->
-    <section id="portofolio" class="portfolio">
 
-        <div class="section-title">
+    <!-- ==================================================
+         HERO SECTION
+    =================================================== -->
 
-            <p class="small-title">
-                KARYA SAYA
-            </p>
+    <section id="home" class="hero-section">
 
-            <h2>
-                Portofolio
-            </h2>
+        <div class="container">
 
-            <p>
-                Beberapa project yang pernah saya kerjakan.
-            </p>
-
-        </div>
+            <div class="row align-items-center g-5">
 
 
-        <!-- GRID PORTFOLIO -->
-        <div class="portfolio-grid">
+                <!-- Text -->
+                <div class="col-lg-6">
 
-
-            <!-- PROJECT 1 -->
-            <div class="portfolio-card">
-
-                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=80"
-                    alt="Website Project">
-
-                <div class="portfolio-content">
-
-                    <span class="category">
-                        WEBSITE
+                    <span class="badge bg-primary mb-3">
+                        WELCOME TO MY WEBSITE
                     </span>
 
-                    <h3>
+                    <h1 class="display-4 fw-bold">
+                        Halo, Saya
+                        <span class="text-primary">
+                            Safari Akbar
+                        </span>
+                    </h1>
+
+                    <h2 class="h3 text-secondary mb-4">
+                        Web Developer
+                    </h2>
+
+                    <p class="lead text-secondary">
+                        Saya memiliki ketertarikan pada dunia teknologi,
+                        desain website, dan pengembangan aplikasi web.
+                    </p>
+
+
+                    <div class="mt-4">
+
+                        <a href="#portofolio" class="btn btn-primary btn-lg me-2">
+                            <i class="bi bi-folder"></i>
+                            Lihat Portofolio
+                        </a>
+
+                        <a href="#biodata" class="btn btn-outline-primary btn-lg">
+                            Tentang Saya
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Image -->
+                <div class="col-lg-6">
+
+                    <div class="hero-image">
+
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80"
+                            class="img-fluid rounded-4 shadow" alt="Workspace Web Developer">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         BIODATA
+    =================================================== -->
+
+    <section id="biodata" class="py-5 bg-white">
+
+        <div class="container">
+
+
+            <!-- Judul -->
+            <div class="text-center mb-5">
+
+                <span class="text-primary fw-bold">
+                    TENTANG SAYA
+                </span>
+
+                <h2 class="display-6 fw-bold mt-2">
+                    About Me
+                </h2>
+
+                <p class="text-secondary">
+                    Informasi singkat mengenai diri saya.
+                </p>
+
+            </div>
+
+
+            <!-- Grid Biodata -->
+
+            <div class="row g-4">
+
+
+                <!-- Box 1 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="info-card text-center p-4 h-100">
+
+                        <div class="icon-box">
+                            <i class="bi bi-person-fill"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Full Name
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Safari Akbar
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Box 2 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="info-card text-center p-4 h-100">
+
+                        <div class="icon-box">
+                            <i class="bi bi-mortarboard-fill"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Education
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            SMK / Mahasiswa
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Box 3 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="info-card text-center p-4 h-100">
+
+                        <div class="icon-box">
+                            <i class="bi bi-briefcase-fill"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Pekerjaan
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Web Developer
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Box 4 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="info-card text-center p-4 h-100">
+
+                        <div class="icon-box">
+                            <i class="bi bi-telephone-fill"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Contact
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            0812-3456-7890
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Box 5 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="info-card text-center p-4 h-100">
+
+                        <div class="icon-box">
+                            <i class="bi bi-controller"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Hobi
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Coding & Gaming
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Box 6 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="info-card text-center p-4 h-100">
+
+                        <div class="icon-box">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Alamat
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Indonesia
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         PORTFOLIO
+    =================================================== -->
+
+    <section id="portofolio" class="py-5 bg-light">
+
+        <div class="container">
+
+
+            <!-- Judul -->
+
+            <div class="text-center mb-5">
+
+                <span class="text-primary fw-bold">
+                    KARYA SAYA
+                </span>
+
+                <h2 class="display-6 fw-bold mt-2">
+                    Portofolio
+                </h2>
+
+                <p class="text-secondary">
+                    Beberapa project yang pernah saya kerjakan.
+                </p>
+
+            </div>
+
+
+            <!-- Portfolio Grid -->
+
+            <div class="row g-4">
+
+
+                <!-- PROJECT 1 -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card portfolio-card h-100 border-0 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Website Sekolah">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge bg-primary mb-2">
+                                WEBSITE
+                            </span>
+
+                            <h5 class="card-title fw-bold">
+                                Website Sekolah
+                            </h5>
+
+                            <p class="card-text text-secondary">
+                                Website informasi sekolah yang dibuat
+                                menggunakan HTML, CSS, dan Bootstrap.
+                            </p>
+
+
+                            <!-- Tombol Modal -->
+
+                            <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal"
+                                data-bs-target="#projectModal1">
+                                Lihat Project
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PROJECT 2 -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card portfolio-card h-100 border-0 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Website Toko Online">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge bg-success mb-2">
+                                E-COMMERCE
+                            </span>
+
+                            <h5 class="card-title fw-bold">
+                                Website Toko Online
+                            </h5>
+
+                            <p class="card-text text-secondary">
+                                Website toko online sederhana dengan
+                                tampilan modern dan responsif.
+                            </p>
+
+
+                            <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal"
+                                data-bs-target="#projectModal2">
+                                Lihat Project
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PROJECT 3 -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card portfolio-card h-100 border-0 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Website Portfolio">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge bg-warning text-dark mb-2">
+                                PORTFOLIO
+                            </span>
+
+                            <h5 class="card-title fw-bold">
+                                Website Portofolio
+                            </h5>
+
+                            <p class="card-text text-secondary">
+                                Website portofolio pribadi untuk
+                                menampilkan profil dan hasil karya.
+                            </p>
+
+
+                            <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal"
+                                data-bs-target="#projectModal3">
+                                Lihat Project
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         MODAL PROJECT 1
+    =================================================== -->
+
+    <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModal1Label" aria-hidden="true">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title fw-bold" id="projectModal1Label">
                         Website Sekolah
-                    </h3>
+                    </h5>
 
-                    <p>
-                        Website informasi sekolah yang dibuat
-                        menggunakan HTML dan CSS.
-                    </p>
-
-                    <a href="#" class="project-button">
-                        Lihat Project →
-                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
 
                 </div>
 
-            </div>
 
+                <div class="modal-body">
 
-            <!-- PROJECT 2 -->
-            <div class="portfolio-card">
+                    <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=80"
+                        class="img-fluid rounded mb-4" alt="Website Sekolah">
 
-                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
-                    alt="Online Store">
+                    <h5>
+                        Tentang Project
+                    </h5>
 
-                <div class="portfolio-content">
-
-                    <span class="category">
-                        WEBSITE
-                    </span>
-
-                    <h3>
-                        Website Toko Online
-                    </h3>
-
-                    <p>
-                        Website toko online sederhana dengan
-                        tampilan yang modern dan menarik.
+                    <p class="text-secondary">
+                        Project ini merupakan website sekolah yang
+                        digunakan untuk menampilkan informasi sekolah,
+                        berita, kegiatan, dan informasi siswa.
                     </p>
 
-                    <a href="#" class="project-button">
-                        Lihat Project →
-                    </a>
+
+                    <h5>
+                        Teknologi
+                    </h5>
+
+                    <span class="badge bg-primary">
+                        HTML
+                    </span>
+
+                    <span class="badge bg-primary">
+                        CSS
+                    </span>
+
+                    <span class="badge bg-primary">
+                        Bootstrap
+                    </span>
 
                 </div>
 
-            </div>
 
+                <div class="modal-footer">
 
-            <!-- PROJECT 3 -->
-            <div class="portfolio-card">
-
-                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
-                    alt="Portfolio Website">
-
-                <div class="portfolio-content">
-
-                    <span class="category">
-                        PORTFOLIO
-                    </span>
-
-                    <h3>
-                        Website Portofolio
-                    </h3>
-
-                    <p>
-                        Website portofolio pribadi untuk menampilkan
-                        profil dan hasil karya.
-                    </p>
-
-                    <a href="#" class="project-button">
-                        Lihat Project →
-                    </a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Tutup
+                    </button>
 
                 </div>
 
@@ -258,27 +546,182 @@
 
         </div>
 
-    </section>
+    </div>
 
 
-    <!-- =========================
+
+    <!-- ==================================================
+         MODAL PROJECT 2
+    =================================================== -->
+
+    <div class="modal fade" id="projectModal2" tabindex="-1" aria-labelledby="projectModal2Label" aria-hidden="true">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title fw-bold" id="projectModal2Label">
+                        Website Toko Online
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=80"
+                        class="img-fluid rounded mb-4" alt="Website Toko Online">
+
+                    <h5>
+                        Tentang Project
+                    </h5>
+
+                    <p class="text-secondary">
+                        Website toko online yang digunakan untuk
+                        menampilkan produk, harga, dan informasi
+                        pembelian.
+                    </p>
+
+
+                    <h5>
+                        Teknologi
+                    </h5>
+
+                    <span class="badge bg-success">
+                        HTML
+                    </span>
+
+                    <span class="badge bg-success">
+                        CSS
+                    </span>
+
+                    <span class="badge bg-success">
+                        Bootstrap
+                    </span>
+
+                </div>
+
+
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Tutup
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==================================================
+         MODAL PROJECT 3
+    =================================================== -->
+
+    <div class="modal fade" id="projectModal3" tabindex="-1" aria-labelledby="projectModal3Label" aria-hidden="true">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title fw-bold" id="projectModal3Label">
+                        Website Portofolio
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80"
+                        class="img-fluid rounded mb-4" alt="Website Portofolio">
+
+                    <h5>
+                        Tentang Project
+                    </h5>
+
+                    <p class="text-secondary">
+                        Website portofolio pribadi untuk menampilkan
+                        biodata, kemampuan, pengalaman, dan hasil
+                        project yang telah dibuat.
+                    </p>
+
+
+                    <h5>
+                        Teknologi
+                    </h5>
+
+                    <span class="badge bg-warning text-dark">
+                        HTML
+                    </span>
+
+                    <span class="badge bg-warning text-dark">
+                        CSS
+                    </span>
+
+                    <span class="badge bg-warning text-dark">
+                        Bootstrap
+                    </span>
+
+                </div>
+
+
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Tutup
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==================================================
          FOOTER
-    ========================== -->
-    <footer>
+    =================================================== -->
 
-        <h3>
-            MyPortfolio
-        </h3>
+    <footer class="bg-dark text-white text-center py-4">
 
-        <p>
-            Dibuat dengan HTML & CSS
-        </p>
+        <div class="container">
 
-        <p>
-            &copy; 2026 Safari Akbar
-        </p>
+            <h5 class="text-primary">
+                MyPortfolio
+            </h5>
+
+            <p class="text-secondary mb-2">
+                Dibuat menggunakan HTML, CSS & Bootstrap
+            </p>
+
+            <p class="mb-0">
+                &copy; 2026 Safari Akbar
+            </p>
+
+        </div>
 
     </footer>
+
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 
