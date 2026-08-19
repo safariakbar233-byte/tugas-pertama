@@ -1,0 +1,517 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+
+    background-color: #ffffff;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #6366f1;
+}
+
+
+/* Menu */
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #6366f1;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 600px;
+
+    padding: 80px 8%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #ffffff
+    );
+}
+
+
+/* Hero text */
+
+.hero-text {
+    max-width: 600px;
+}
+
+
+.small-title {
+    color: #6366f1;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+
+.hero-text h1 {
+    font-size: 55px;
+
+    color: #111827;
+
+    margin-bottom: 5px;
+}
+
+
+.hero-text h2 {
+    font-size: 28px;
+
+    color: #6366f1;
+
+    margin-bottom: 20px;
+}
+
+
+.description {
+    color: #6b7280;
+
+    font-size: 17px;
+
+    margin-bottom: 30px;
+}
+
+
+/* Button */
+
+.button {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    background-color: #6366f1;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.button:hover {
+    background-color: #4f46e5;
+
+    transform: translateY(-3px);
+}
+
+
+/* Hero image */
+
+.hero-image img {
+    width: 100%;
+
+    max-width: 600px;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+
+.section-title h2 {
+    font-size: 38px;
+
+    color: #111827;
+
+    margin-bottom: 10px;
+}
+
+
+.section-title p:not(.small-title) {
+    color: #6b7280;
+}
+
+
+/* =========================
+   BIODATA
+========================= */
+
+.biodata {
+    padding: 80px 8%;
+
+    background-color: white;
+}
+
+
+/* CSS GRID */
+
+.biodata-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+/* Biodata Box */
+
+.biodata-box {
+    padding: 30px;
+
+    text-align: center;
+
+    background-color: #f8fafc;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+
+.biodata-box:hover {
+    background-color: #eef2ff;
+
+    border-color: #6366f1;
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(99, 102, 241, 0.15);
+}
+
+
+.biodata-box span {
+    font-size: 35px;
+}
+
+
+.biodata-box h3 {
+    margin-top: 10px;
+
+    color: #374151;
+}
+
+
+.biodata-box p {
+    color: #6b7280;
+}
+
+
+/* =========================
+   PORTFOLIO
+========================= */
+
+.portfolio {
+    padding: 80px 8%;
+
+    background-color: #f5f7fb;
+}
+
+
+/* Portfolio Grid */
+
+.portfolio-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* Portfolio Card */
+
+.portfolio-card {
+    background-color: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Portfolio image */
+
+.portfolio-card img {
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+}
+
+
+/* Portfolio content */
+
+.portfolio-content {
+    padding: 25px;
+}
+
+
+.category {
+    color: #6366f1;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+.portfolio-content h3 {
+    font-size: 22px;
+
+    margin: 8px 0;
+}
+
+
+.portfolio-content p {
+    color: #6b7280;
+
+    margin-bottom: 20px;
+}
+
+
+/* Project button */
+
+.project-button {
+    text-decoration: none;
+
+    color: #6366f1;
+
+    font-weight: bold;
+}
+
+
+.project-button:hover {
+    color: #4f46e5;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 40px;
+
+    background-color: #111827;
+
+    color: white;
+}
+
+
+footer h3 {
+    color: #818cf8;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+
+
+footer p {
+    color: #9ca3af;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .hero-text {
+        margin: auto;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+
+
+    .biodata-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .portfolio-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* HP */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+
+    .menu {
+        gap: 15px;
+
+        font-size: 14px;
+    }
+
+
+    .hero {
+        padding: 50px 5%;
+    }
+
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+
+    .hero-text h2 {
+        font-size: 22px;
+    }
+
+
+    .hero-image img {
+        height: 280px;
+    }
+
+
+    .biodata {
+        padding: 60px 5%;
+    }
+
+
+    .biodata-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .portfolio {
+        padding: 60px 5%;
+    }
+
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

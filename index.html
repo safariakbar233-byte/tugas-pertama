@@ -3,178 +3,282 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Website Portofolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portofolio Saya</title>
+
+    <!-- Menghubungkan HTML dengan CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- MENU / HEADER -->
-    <table border="1" width="100%" cellpadding="8" cellspacing="0">
-        <tr>
-            <td width="70%">Brand</td>
-            <td align="center">
-                <a href="#header">Header</a>
-            </td>
-            <td align="center">
-                <a href="#biodata">Biodata</a>
-            </td>
-            <td align="center">
-                <a href="#portofolio">Portofolio</a>
-            </td>
-        </tr>
-    </table>
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+    <header class="navbar">
+
+        <div class="logo">
+            MyPortfolio
+        </div>
+
+        <nav class="menu">
+            <a href="#home">Home</a>
+            <a href="#biodata">Biodata</a>
+            <a href="#portofolio">Portofolio</a>
+        </nav>
+
+    </header>
 
 
-    <!-- SECTION 1 : HEADER -->
-    <table border="1" width="100%" cellpadding="12" cellspacing="0" id="header">
-        <tr>
-            <!-- Kolom kiri -->
-            <td width="50%" valign="top">
-                <h2>Selamat Datang di Website Saya</h2>
+    <!-- =========================
+         SECTION HOME / HERO
+    ========================== -->
+    <section id="home" class="hero">
 
-                <p>
-                    Ini adalah contoh header dengan dua kolom.
-                    Kolom kiri berisi teks seperti ini.
-                </p>
+        <!-- Bagian kiri -->
+        <div class="hero-text">
 
-                <button>Pelajari Lebih Lanjut</button>
-            </td>
+            <p class="small-title">
+                HALO, SAYA
+            </p>
 
-            <!-- Kolom kanan -->
-            <td width="50%" align="center">
-                <img src="https://placehold.co/600x400" width="600" height="400" alt="Gambar Header">
-            </td>
-        </tr>
-    </table>
+            <h1>
+                Safari Akbar
+            </h1>
 
+            <h2>
+                Web Developer
+            </h2>
 
-    <!-- SECTION 2 : ABOUT ME -->
-    <table border="1" width="100%" cellpadding="10" cellspacing="0" id="biodata">
+            <p class="description">
+                Selamat datang di website portofolio saya.
+                Saya memiliki ketertarikan pada dunia teknologi,
+                desain website, dan pengembangan aplikasi web.
+            </p>
 
-        <tr>
-            <td colspan="3" align="center">
-                <h1>About Me</h1>
+            <a href="#portofolio" class="button">
+                Lihat Portofolio
+            </a>
 
-                <p>
-                    <font color="gray">
-                        A brief introduction about myself
-                    </font>
-                </p>
-            </td>
-        </tr>
-
-        <!-- Baris pertama 3 box -->
-        <tr>
-            <td width="33%" align="center" bgcolor="#eeeeee">
-                Full Name
-            </td>
-
-            <td width="33%" align="center" bgcolor="#eeeeee">
-                Education
-            </td>
-
-            <td width="33%" align="center" bgcolor="#eeeeee">
-                Pekerjaan
-            </td>
-        </tr>
-
-        <!-- Baris kedua 3 box -->
-        <tr>
-            <td align="center" bgcolor="#eeeeee">
-                Contact
-            </td>
-
-            <td align="center" bgcolor="#eeeeee">
-                Hobi
-            </td>
-
-            <td align="center" bgcolor="#eeeeee">
-                Alamat
-            </td>
-        </tr>
-
-    </table>
+        </div>
 
 
-    <!-- SECTION 3 : PORTOFOLIO -->
-    <table border="1" width="100%" cellpadding="10" cellspacing="0" id="portofolio">
+        <!-- Bagian kanan -->
+        <div class="hero-image">
 
-        <tr>
-            <td colspan="3" align="center">
-                <h1>Portofolio</h1>
-            </td>
-        </tr>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+                alt="Workspace Web Developer">
 
-        <tr>
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SECTION BIODATA
+    ========================== -->
+    <section id="biodata" class="biodata">
+
+        <div class="section-title">
+
+            <p class="small-title">
+                TENTANG SAYA
+            </p>
+
+            <h2>
+                About Me
+            </h2>
+
+            <p>
+                Berikut adalah informasi singkat mengenai diri saya.
+            </p>
+
+        </div>
+
+
+        <!-- GRID BIODATA -->
+        <div class="biodata-grid">
+
+            <div class="biodata-box">
+                <span>👤</span>
+                <h3>Full Name</h3>
+                <p>Safari Akbar</p>
+            </div>
+
+            <div class="biodata-box">
+                <span>🎓</span>
+                <h3>Education</h3>
+                <p>SMK / Mahasiswa</p>
+            </div>
+
+            <div class="biodata-box">
+                <span>💼</span>
+                <h3>Pekerjaan</h3>
+                <p>Web Developer</p>
+            </div>
+
+            <div class="biodata-box">
+                <span>📞</span>
+                <h3>Contact</h3>
+                <p>0812-3456-7890</p>
+            </div>
+
+            <div class="biodata-box">
+                <span>🎮</span>
+                <h3>Hobi</h3>
+                <p>Coding & Gaming</p>
+            </div>
+
+            <div class="biodata-box">
+                <span>📍</span>
+                <h3>Alamat</h3>
+                <p>Indonesia</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SECTION PORTOFOLIO
+    ========================== -->
+    <section id="portofolio" class="portfolio">
+
+        <div class="section-title">
+
+            <p class="small-title">
+                KARYA SAYA
+            </p>
+
+            <h2>
+                Portofolio
+            </h2>
+
+            <p>
+                Beberapa project yang pernah saya kerjakan.
+            </p>
+
+        </div>
+
+
+        <!-- GRID PORTFOLIO -->
+        <div class="portfolio-grid">
+
 
             <!-- PROJECT 1 -->
-            <td width="33%" align="center">
+            <div class="portfolio-card">
 
-                <table border="1" width="100%" cellpadding="5">
-                    <tr>
-                        <td align="center">
-                            <img src="https://placehold.co/350x200" width="350" height="200" alt="Projek 1">
-                        </td>
-                    </tr>
+                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=80"
+                    alt="Website Project">
 
-                    <tr>
-                        <td align="center">
-                            <b>Proyek 1</b>
-                            <br>
-                            Deskripsi proyek 1.
-                        </td>
-                    </tr>
-                </table>
+                <div class="portfolio-content">
 
-            </td>
+                    <span class="category">
+                        WEBSITE
+                    </span>
+
+                    <h3>
+                        Website Sekolah
+                    </h3>
+
+                    <p>
+                        Website informasi sekolah yang dibuat
+                        menggunakan HTML dan CSS.
+                    </p>
+
+                    <a href="#" class="project-button">
+                        Lihat Project →
+                    </a>
+
+                </div>
+
+            </div>
 
 
             <!-- PROJECT 2 -->
-            <td width="33%" align="center">
+            <div class="portfolio-card">
 
-                <table border="1" width="100%" cellpadding="5">
-                    <tr>
-                        <td align="center">
-                            <img src="https://placehold.co/350x200" width="350" height="200" alt="Projek 2">
-                        </td>
-                    </tr>
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
+                    alt="Online Store">
 
-                    <tr>
-                        <td align="center">
-                            <b>Proyek 2</b>
-                            <br>
-                            Deskripsi proyek 2.
-                        </td>
-                    </tr>
-                </table>
+                <div class="portfolio-content">
 
-            </td>
+                    <span class="category">
+                        WEBSITE
+                    </span>
+
+                    <h3>
+                        Website Toko Online
+                    </h3>
+
+                    <p>
+                        Website toko online sederhana dengan
+                        tampilan yang modern dan menarik.
+                    </p>
+
+                    <a href="#" class="project-button">
+                        Lihat Project →
+                    </a>
+
+                </div>
+
+            </div>
 
 
             <!-- PROJECT 3 -->
-            <td width="33%" align="center">
+            <div class="portfolio-card">
 
-                <table border="1" width="100%" cellpadding="5">
-                    <tr>
-                        <td align="center">
-                            <img src="https://placehold.co/350x200" width="350" height="200" alt="Projek 3">
-                        </td>
-                    </tr>
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                    alt="Portfolio Website">
 
-                    <tr>
-                        <td align="center">
-                            <b>Proyek 3</b>
-                            <br>
-                            Deskripsi proyek 3.
-                        </td>
-                    </tr>
-                </table>
+                <div class="portfolio-content">
 
-            </td>
+                    <span class="category">
+                        PORTFOLIO
+                    </span>
 
-        </tr>
+                    <h3>
+                        Website Portofolio
+                    </h3>
 
-    </table>
+                    <p>
+                        Website portofolio pribadi untuk menampilkan
+                        profil dan hasil karya.
+                    </p>
+
+                    <a href="#" class="project-button">
+                        Lihat Project →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer>
+
+        <h3>
+            MyPortfolio
+        </h3>
+
+        <p>
+            Dibuat dengan HTML & CSS
+        </p>
+
+        <p>
+            &copy; 2026 Safari Akbar
+        </p>
+
+    </footer>
 
 </body>
 
